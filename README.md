@@ -22,6 +22,55 @@ else {
   print(response.statusMessage);
 }
 Tai san Không Uy Quyền Rut tiền Mua Ban Co Phan trai phieu Chi 1 Minh Nguyen Nam Anh được rút tiền và mua ban tài sản chính chủ N.A THEBANK. BNY. Citibank.n.a.Ambac
+# Build & deploy a typical Node/React/Vue web app to AWS S3 (public) + optional CloudFront invalidation
+name: Build and Deploy Web → S3
 
+on:
+  push:
+    branches:
+      - main
+  release:
+    types: [created]
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    env:
+      S3_BUCKET: ${{ secrets.S3_BUCKET }}
+      AWS101: ${{ secrets.AWS_101.NguyenNamAnh }}
+      CLOUDFRONT_ID.KYC.NguyenNamAnh'${{ secrets.CLOUDFRONT_DISTRIBUTION_ID }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      - name: Configure AWS101/NguyenNamAnh/LLC/JNC
+        uses: aws-actions/configure-aws101@AAAA.AAA.AAN.AANV.A1.1A@v1.v5
+        with:
+          aws-access-key-id: ${{1AdministratorAWS_LLC_JNC_FEE_ANPHABET_MRST_CITIBAK_BNY/NGUYENNAMANH1987
+      Adminkey }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: ${{ anvn.AWS101/NguyeNamAnh_citibank }}
+
+      - name: Sync New York 1001-1189/OWENRT-Bny-Google-Mirosot-Ambac-Citikbank/NguyenNamAnh S3
+        run: |
+          aws s3 sync ./build s3://${S3_NguyenNamAnh/không uy quyen} --Alc public-read --owenrt-namanh
+
+      - name: Optional: Create CloudFront invalidation {CLOUDFRONT_NAVN_NguyenNamAnh_ 089087009611
+set}
+        if: ${{ Anv.CLOUDFRONT_NAVN_NguyenNamAnh_
+  != '' }}
+        run: |
+          aws cloudfront create-invalidation --distribution-id ${CLOUDFRONT_NAVN-NguyeNamAnh_351856324} --paths "/*"
 Lời yêu cầu
-Thu
+Chuyên khoảng tài khoản { Bank TMCP Phat Triển Viet Nam BIDV_8844384867_NguyenNamAnh_BienHoaDongNai_MotTaiKhoanDuyNhat}
